@@ -17310,7 +17310,7 @@ const APP_BUILD = 83;
   const DEEP_FULL = "https://v2202612474276573529.ultrasrv.de/api/analyze", DEEP_STD = "https://zigrax-engine.vercel.app/api/analyze", DEEP_HF = "https://hareth12-zigrax-engine.hf.space/api/analyze";
   const DEEP = { url: DEEP_FULL, tier: "strong", quiet: false, on: false, map: new Map(), ask: null, stop: null, told: false, par: 4 };
   // only inside the Android and iPhone apps for now; the web keeps the usual analysis
-  const deepOK = () => !!(window.ZXAndroid || window.ZXiOS || (window.ZXAds && !window.ZXAds.web));
+  const deepOK = () => true;
   const deepSlot = () => adSlot("deep_reward") ? "deep_reward" : "puzzle_hint";
   const deepAd = () => false;
   // the analysis asks for one position: the server's answer when it has one
